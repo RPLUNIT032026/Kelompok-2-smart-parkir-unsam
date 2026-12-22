@@ -1,0 +1,19 @@
+Nama Produk: Smart Parking Digital Twin Kampus (Universitas Samudra)
+
+Ringkasan Fitur Utama:
+
+Pemantauan Denah Real-Time (20 Slot): Satu denah interaktif yang mencakup 10 petak motor (M-01 s.d. M-10 di sisi kiri) dan 10 petak mobil (C-01 s.d. C-10 di sisi kanan) dengan indikator warna:
+
+Hijau: Kosong (empty)
+
+Merah: Terisi (occupied)
+
+Oranye: Dalam Perbaikan (maintenance)
+
+Akses Publik & Admin: Pengunjung dapat memantau ketersediaan petak secara langsung tanpa akun. Admin yang terautentikasi dapat melihat detail pelat nomor, waktu masuk, serta mengendalikan status petak dan simulasi.
+
+Manajemen Akun Admin Berjenjang: Mendukung Register Perdana (menjadi project owner / admin utama saat instalasi lokal belum memiliki pemilik), sedangkan pendaftar berikutnya masuk status pending menunggu persetujuan (active/rejected) admin utama.
+
+Simulasi Otomatis & Kontrol Manual: Mendukung mode kecepatan slow, normal, dan fast, fitur Mulai/Jeda Simulasi, Reset (mengosongkan petak tanpa menghapus riwayat), serta dukungan eksekusi latar (worker.php) meskipun semua tab browser ditutup.
+
+Laporan Harian WIB & Ekspor CSV: Filter berdasarkan tanggal untuk menampilkan daftar kendaraan masuk (hingga 50 baris per halaman), grafik masuk/keluar per jam, rekap jenis kendaraan, lima slot terpopuler, dan unduhan data CSV.
