@@ -1,4 +1,4 @@
-## 3. User Manual (Panduan Penggunaan Aplikasi)
+## User Manual (Panduan Penggunaan Aplikasi)
 
 ### A. Untuk Pengunjung (Publik)
 1. Buka tautan aplikasi (**Online** atau **Lokal**) melalui browser.
